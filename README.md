@@ -8,7 +8,7 @@
 
 ![Experiment overview](reports/visual/01_overview.png)
 
-![Statistical evidence](reports/visual/02_evidence.png)
+![Statistical evidence](reports/visual/02_evidence-2.png)
 
 ![Product decision](reports/visual/03_decision.png)
 
